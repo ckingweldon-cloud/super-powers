@@ -5,7 +5,7 @@
 
 This repository can be added as an **extension** in MakeCode.
 
-* open [https://minecraft.makecode.com/](https://minecraft.makecode.com/)
+* open https://makecode.com/_hETLqXe7gYa4
 * click on **New Project**
 * click on **Extensions** under the gearwheel menu
 * search for **https://github.com/ckingweldon-cloud/super-powers** and import
